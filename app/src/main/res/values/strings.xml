@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">خريطة العراق</string>
+    <string name="search_hint">ابحث عن مكان...</string>
+    <string name="my_location">موقعي</string>
+    <string name="route">الطريق</string>
+    <string name="emergency">طوارئ</string>
+    <string name="clear">مسح</string>
+</resources>

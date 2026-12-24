@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Background -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M0,0h108v108H0z" />
+    <!-- Map pin -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,28C42.4,28 33,37.4 33,49c0,15.75 21,39 21,39s21,-23.25 21,-39C75,37.4 65.6,28 54,28zM54,58c-4.97,0 -9,-4.03 -9,-9s4.03,-9 9,-9 9,4.03 9,9 -4.03,9 -9,9z" />
+</vector>
